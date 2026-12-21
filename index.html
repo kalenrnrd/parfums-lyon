@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Journée parfums à Lyon</title>
+<meta name="claude:search" content="Itinéraire d'une journée parfumeries à Lyon, à suivre sur téléphone : trains aller et retour depuis Tarare et L'Arbresle, boutiques dans l'ordre avec heures et adresses, boutons Google Maps. Page rose et bordeaux avec un flacon illustré et une ligne d'étapes verticale. Planning de visite, feuille de route.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#24071a);--ink:light-dark(#43082a,#ffe3ec);--hero:light-dark(#f7a8c1,#5c0f3a);--btn:light-dark(#43082a,#f7a8c1);--on:light-dark(#fff,#43082a);--line:light-dark(#d81e5b,#ff6f9c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+.in{max-width:760px;margin:auto;padding:28px max(5vw,16px)}
+header,footer{background:var(--hero)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) 34%;gap:12px;align-items:end}
+h1,h2{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,9vw,52px)}h2{font-size:28px;margin-bottom:14px}
+p{margin:8px 0}svg{width:100%;height:auto;display:block}
+.train{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:22px}
+.train b{display:block;font-size:clamp(23px,7vw,32px);line-height:1.1}
+.train span{font-size:14px}
+a.go{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;border-radius:22px;background:var(--btn);color:var(--on);font-weight:700;text-decoration:none}
+a.big{width:100%;min-height:52px;border-radius:26px;margin-top:16px}
+a:focus-visible{outline:3px solid var(--line);outline-offset:3px}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:34px;padding-bottom:26px;position:relative}
+li::before{content:"";position:absolute;left:69px;top:12px;bottom:-12px;width:4px;background:var(--line)}
+li:last-child::before{display:none}
+li::after{content:"";position:absolute;left:62px;top:3px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:4px solid var(--line)}
+time{font-weight:700}h3{margin:0;font-size:19px;line-height:1.25}li p{margin:3px 0 9px}
+ul{padding-left:20px;margin:0}ul li{display:list-item;padding:0 0 8px}ul li::before,ul li::after{display:none}
+</style></head><body>
+<header><div class="in">
+<div class="top"><div><h1>Journée parfums à Lyon</h1><p>Aller dans le même TER 86615, direction Lyon Perrache.</p></div>
+<svg viewBox="0 0 120 150" role="img" aria-label="Flacon de parfum"><ellipse cx="62" cy="143" rx="52" ry="6" fill="#43082a" opacity=".25"/><rect x="42" y="6" width="36" height="30" rx="4" fill="#43082a"/><rect x="42" y="6" width="10" height="30" rx="4" fill="#8a2458"/><rect x="50" y="36" width="20" height="12" fill="#e9c6d2"/><rect x="12" y="48" width="96" height="94" rx="14" fill="#fff" opacity=".75"/><path d="M20 78q20-8 40 0t40 0v44q0 12-12 12H32q-12 0-12-12z" fill="#d81e5b"/><path d="M84 74q8 1 16 4v44q0 12-12 12h-4z" fill="#a50f43"/><rect x="36" y="90" width="48" height="26" rx="2" fill="#fff"/><text x="60" y="108" text-anchor="middle" font-family="Gloock,Georgia,serif" font-size="14" fill="#43082a">Lyon</text><path d="M20 62v-2q0-5 6-5" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div>
+<div class="train"><div><b>10h09</b><span>Tarare</span></div><div><b>10h22</b><span>L’Arbresle</span></div><div><b>11h03</b><span>Lyon Perrache</span></div></div>
+<a class="go big" id="all">Ouvrir tout le parcours dans Maps</a>
+<p>À pied, de la gare de Perrache au Printemps.</p>
+</div></header>
+<main class="in"><h2>Les étapes</h2><ol id="steps"></ol></main>
+<footer><div class="in"><h2>Retour depuis Part-Dieu</h2><p>TER 86618, le même pour vous deux.</p>
+<div class="train"><div><b>17h08</b><span>Lyon Part-Dieu</span></div><div><b>17h36</b><span>L’Arbresle</span></div><div><b>17h49</b><span>Tarare</span></div></div>
+<p><strong>Raté ?</strong> 17h34 direct pour Tarare (18h07), sans arrêt à L’Arbresle. Ou 18h08 pour L’Arbresle (18h36) et Tarare (18h50).</p></div></footer>
+<section class="in"><h2>À vérifier avant de partir</h2><ul>
+<li>Trains relevés pour le mardi 22 décembre 2026. Revérifiez votre date sur <a href="https://www.sncf-connect.com/train/horaires/tarare/lyon" style="color:inherit">SNCF Connect</a>.</li>
+<li>Les horaires d’ouverture des boutiques ne sont pas confirmés. Regardez leur fiche la veille.</li>
+<li>Maison Laugier : mercredi à samedi, 10h à 18h, d’après une annonce en ligne.</li>
+<li>Les heures de passage dans les boutiques sont une proposition.</li>
+<li>Métro : validez avec le même téléphone à chaque portique. Le TER demande un billet à part.</li></ul></section>
+<script>{
+const e=encodeURIComponent,P='Gare de Lyon Perrache',base='https://www.google.com/maps/dir/?api=1';
+// heure, nom, détail, lieu Google Maps, mode
+const S=[['11h10','Le Paravent','Parfums de niche','Le Paravent parfumerie Lyon'],['11h40','Odorem','Haute parfumerie française','Odorem Lyon'],['12h10','Diptyque','Après la place Bellecour','Diptyque Lyon'],['12h40','Maison Laugier','Ouvert du mercredi au samedi, à vérifier','Maison Laugier Lyon'],['13h00','Pause déjeuner','Rue Mercière','Rue Mercière Lyon'],['14h15','L’Atelier Parfumé','Téléphone : 04 72 40 23 14',"L'Atelier Parfumé Lyon"],['15h00','Printemps','Dernière parfumerie','Printemps Lyon'],['16h15','Direction gare Part-Dieu','Métro A de Cordeliers à Charpennes, puis B jusqu’à Part-Dieu. Train à 17h08.','Gare de Lyon Part-Dieu','transit']];
+const way=S.filter(s=>!/Pause|Printemps|Direction/.test(s[1])).map(s=>s[3]);
+document.getElementById('all').href=`${base}&origin=${e(P)}&destination=${e('Printemps Lyon')}&waypoints=${e(way.join('|'))}&travelmode=walking`;
+document.getElementById('steps').innerHTML=S.map(s=>`<li><time>${s[0]}</time><div><h3>${s[1]}</h3><p>${s[2]}</p><a class="go" href="${base}&destination=${e(s[3])}&travelmode=${s[4]||'walking'}" aria-label="Y aller : ${s[1]}">Y aller</a></div></li>`).join('');
+}</script></body></html>

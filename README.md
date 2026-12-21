@@ -10,16 +10,16 @@
 
 ## Les étapes
 
-| Heure | Lieu | Maps |
-|---|---|---|
-| 11h10 | Le Paravent | [Y aller](https://www.google.com/maps/dir/?api=1&destination=Le%20Paravent%20parfumerie%20Lyon&travelmode=walking) |
-| 11h40 | Odorem | [Y aller](https://www.google.com/maps/dir/?api=1&destination=Odorem%20Lyon&travelmode=walking) |
-| 12h10 | Diptyque | [Y aller](https://www.google.com/maps/dir/?api=1&destination=Diptyque%20Lyon&travelmode=walking) |
-| 12h40 | Maison Laugier | [Y aller](https://www.google.com/maps/dir/?api=1&destination=Maison%20Laugier%20Lyon&travelmode=walking) |
-| 13h00 | Pause déjeuner, rue Mercière | [Y aller](https://www.google.com/maps/dir/?api=1&destination=Rue%20Merci%C3%A8re%20Lyon&travelmode=walking) |
-| 14h15 | L'Atelier Parfumé | [Y aller](https://www.google.com/maps/dir/?api=1&destination=L%27Atelier%20Parfum%C3%A9%20Lyon&travelmode=walking) |
-| 15h00 | Printemps | [Y aller](https://www.google.com/maps/dir/?api=1&destination=Printemps%20Lyon&travelmode=walking) |
-| 16h15 | Métro A de Cordeliers à Charpennes, puis B jusqu'à Part-Dieu | [Y aller](https://www.google.com/maps/dir/?api=1&destination=Gare%20de%20Lyon%20Part-Dieu&travelmode=transit) |
+| Heure | Lieu | Maps | Site |
+|---|---|---|---|
+| 11h10 | Le Paravent | [Y aller](https://www.google.com/maps/dir/?api=1&destination=Le%20Paravent%20parfumerie%20Lyon&travelmode=walking) | [Site](https://le-paravent.fr/) |
+| 11h40 | Odorem | [Y aller](https://www.google.com/maps/dir/?api=1&destination=Odorem%20Lyon&travelmode=walking) | [Site](https://www.odorem.fr/) |
+| 12h10 | Diptyque | [Y aller](https://www.google.com/maps/dir/?api=1&destination=Diptyque%20Lyon&travelmode=walking) | [Site](https://www.diptyqueparis.com/fr_fr/) |
+| 12h40 | Maison Laugier | [Y aller](https://www.google.com/maps/dir/?api=1&destination=Maison%20Laugier%20Lyon&travelmode=walking) | [Site](https://maisonlaugier.com/) |
+| 13h00 | Pause déjeuner, rue Mercière | [Y aller](https://www.google.com/maps/dir/?api=1&destination=Rue%20Merci%C3%A8re%20Lyon&travelmode=walking) | |
+| 14h15 | L'Atelier Parfumé | [Y aller](https://www.google.com/maps/dir/?api=1&destination=L%27Atelier%20Parfum%C3%A9%20Lyon&travelmode=walking) | [Site](https://www.atelierparfume.com/) |
+| 15h00 | Printemps | [Y aller](https://www.google.com/maps/dir/?api=1&destination=Printemps%20Lyon&travelmode=walking) | [Site](https://www.printemps.com/fr/fr/printemps-lyon) |
+| 16h15 | Métro A de Cordeliers à Charpennes, puis B jusqu'à Part-Dieu | [Y aller](https://www.google.com/maps/dir/?api=1&destination=Gare%20de%20Lyon%20Part-Dieu&travelmode=transit) | |
 
 ## Retour : TER 86618
 

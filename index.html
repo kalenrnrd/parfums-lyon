@@ -2,7 +2,7 @@
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Journée parfums à Lyon</title>
-<meta name="claude:search" content="Itinéraire d'une journée parfumeries à Lyon, à suivre sur téléphone : trains aller et retour depuis Tarare et L'Arbresle, boutiques dans l'ordre avec heures et adresses, boutons Google Maps. Page rose et bordeaux avec un flacon illustré et une ligne d'étapes verticale. Planning de visite, feuille de route.">
+<meta name="claude:search" content="Itinéraire d'une journée parfumeries à Lyon, à suivre sur téléphone : trains aller et retour depuis Tarare et L'Arbresle, boutiques dans l'ordre avec heures et adresses, boutons Google Maps et liens vers les sites des boutiques. Page rose et bordeaux avec un flacon illustré et une ligne d'étapes verticale. Planning de visite, feuille de route.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;600;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#24071a);--ink:light-dark(#43082a,#ffe3ec);--hero:light-dark(#f7a8c1,#5c0f3a);--btn:light-dark(#43082a,#f7a8c1);--on:light-dark(#fff,#43082a);--line:light-dark(#d81e5b,#ff6f9c)}
@@ -19,6 +19,7 @@ p{margin:8px 0}svg{width:100%;height:auto;display:block}
 .train b{display:block;font-size:clamp(23px,7vw,32px);line-height:1.1}
 .train span{font-size:14px}
 a.go{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;border-radius:22px;background:var(--btn);color:var(--on);font-weight:700;text-decoration:none}
+a.site{background:none;color:var(--ink);border:2px solid var(--btn);margin-left:6px}
 a.big{width:100%;min-height:52px;border-radius:26px;margin-top:16px}
 a:focus-visible{outline:3px solid var(--line);outline-offset:3px}
 ol{list-style:none;margin:0;padding:0}
@@ -50,7 +51,8 @@ ul{padding-left:20px;margin:0}ul li{display:list-item;padding:0 0 8px}ul li::bef
 const e=encodeURIComponent,P='Gare de Lyon Perrache',base='https://www.google.com/maps/dir/?api=1';
 // heure, nom, détail, lieu Google Maps, mode
 const S=[['11h10','Le Paravent','Parfums de niche','Le Paravent parfumerie Lyon'],['11h40','Odorem','Haute parfumerie française','Odorem Lyon'],['12h10','Diptyque','Après la place Bellecour','Diptyque Lyon'],['12h40','Maison Laugier','Ouvert du mercredi au samedi, à vérifier','Maison Laugier Lyon'],['13h00','Pause déjeuner','Rue Mercière','Rue Mercière Lyon'],['14h15','L’Atelier Parfumé','Téléphone : 04 72 40 23 14',"L'Atelier Parfumé Lyon"],['15h00','Printemps','Dernière parfumerie','Printemps Lyon'],['16h15','Direction gare Part-Dieu','Métro A de Cordeliers à Charpennes, puis B jusqu’à Part-Dieu. Train à 17h08.','Gare de Lyon Part-Dieu','transit']];
+const W={'Le Paravent': 'https://le-paravent.fr/', 'Odorem': 'https://www.odorem.fr/', 'Diptyque': 'https://www.diptyqueparis.com/fr_fr/', 'Maison Laugier': 'https://maisonlaugier.com/', 'L’Atelier Parfumé': 'https://www.atelierparfume.com/', 'Printemps': 'https://www.printemps.com/fr/fr/printemps-lyon'};
 const way=S.filter(s=>!/Pause|Printemps|Direction/.test(s[1])).map(s=>s[3]);
 document.getElementById('all').href=`${base}&origin=${e(P)}&destination=${e('Printemps Lyon')}&waypoints=${e(way.join('|'))}&travelmode=walking`;
-document.getElementById('steps').innerHTML=S.map(s=>`<li><time>${s[0]}</time><div><h3>${s[1]}</h3><p>${s[2]}</p><a class="go" href="${base}&destination=${e(s[3])}&travelmode=${s[4]||'walking'}" aria-label="Y aller : ${s[1]}">Y aller</a></div></li>`).join('');
+document.getElementById('steps').innerHTML=S.map(s=>`<li><time>${s[0]}</time><div><h3>${s[1]}</h3><p>${s[2]}</p><a class="go" href="${base}&destination=${e(s[3])}&travelmode=${s[4]||'walking'}" aria-label="Y aller : ${s[1]}">Y aller</a>${W[s[1]]?` <a class="go site" href="${W[s[1]]}" target="_blank" rel="noopener" aria-label="Site de ${s[1]}">Site</a>`:''}</div></li>`).join('');
 }</script></body></html>

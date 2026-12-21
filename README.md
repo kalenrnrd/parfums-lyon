@@ -1,5 +1,7 @@
 # Journée parfums à Lyon
 
+# 👉 [OUVRIR LE SITE](https://kalenrnrd.github.io/parfums-lyon/)
+
 ## [Ouvrir tout le parcours dans Google Maps](https://www.google.com/maps/dir/?api=1&origin=Gare%20de%20Lyon%20Perrache&destination=Printemps%20Lyon&waypoints=Le%20Paravent%20parfumerie%20Lyon%7COdorem%20Lyon%7CDiptyque%20Lyon%7CMaison%20Laugier%20Lyon%7CL%27Atelier%20Parfum%C3%A9%20Lyon&travelmode=walking)
 
 ## Aller : TER 86615
